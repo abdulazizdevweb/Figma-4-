@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.about-hero{
+    height: 450px;
+    margin-bottom: 150px;
+    padding-top: 247px;
+    background: url("/Portfolio-Standard/ola/Banner\ \(4\).png") center / cover no-repeat
+}
+.about-hero-conteiner{
+    width: min(1920px, calc(100% - 48px));
+    margin-left: auto;
+    margin-right: auto;
+}
+.shop-grid {
+  width: 1401px;
+  max-width: 100%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 27px;
+  row-gap: 43px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-thumb {
+  position: relative;
+  height: 420px;
+  border-radius: 30px;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+
+.product-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hover-layer {
+  position: absolute;
+  inset: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(6px);
+  border-radius: 30px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.product-thumb:hover .hover-layer {
+  opacity: 1;
+}
+
+.hover-arrow {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #7eb693;
+  color: #fff;
+  font-size: 24px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.product-name {
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.2;
+  color: #274c5b;
+  margin-bottom: 4px;
+}
+
+.product-tag {
+  font-family: "Kaushan Script", cursive;
+  font-size: 16px;
+  color: #7eb693;
+}

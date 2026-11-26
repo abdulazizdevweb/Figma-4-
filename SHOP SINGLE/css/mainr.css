@@ -1,0 +1,270 @@
+.about-hero{
+    height: 450px;
+    padding-top: 247px;
+    background: url("/Shop-single-imgs/Banner\ \(2\).png") center / cover no-repeat
+}
+.about-hero-conteiner{
+    width: min(1920px, calc(100% - 48px));
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1920px;
+}
+.health{
+    padding-top: 135px;
+}
+.health-conteiner{
+    max-width: 1400px;
+   margin-left: auto;
+   margin-right: auto;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+
+.health-left{
+    position: relative;
+    width: 485px;
+    flex-shrink: 0;
+}
+.health-left img{
+    display: block;
+    width: 100%;
+    border-radius: 20px;
+}
+.health-t{
+    position: absolute;
+    top: 16px;
+    left: 20px;
+}
+.health-left-title{
+    display: inline-block;
+    font-family: 'Open Sans', sans-serif;
+    color: white;
+    background-color: rgba(39, 76, 91, 1);
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 100%;
+    padding: 6px 13px 7px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+
+.health-right{
+    flex: 1;
+    font-family: 'Roboto', sans-serif;
+}
+.health-title{
+    font-size: 32px;
+    font-weight: 500;
+    color: rgba(39, 76, 91, 1);
+    line-height: 120%;
+    margin-bottom: 12px;
+}
+.health-stars{
+    color: #ffa95a;
+    font-size: 16px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+.health-price{
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+.health-old-price{
+    font-size: 16px;
+    color: #a0a0a0;
+    text-decoration: line-through;
+}
+.health-new-price{
+    font-size: 20px;
+    font-weight: 700;
+    color: rgba(39, 76, 91, 1);
+}
+.health-text{
+    max-width: 520px;
+    font-size: 15px;
+    line-height: 160%;
+    color: #6b6b6b;
+    margin-bottom: 30px;
+}
+
+
+.health-buy{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.health-qty-label{
+    font-size: 15px;
+    font-weight: 700;
+    color: rgba(39, 76, 91, 1);
+}
+.health-qty{
+    width: 112px;
+    height: 52px;
+    border: 1px solid rgba(39, 76, 91, 1);
+    border-radius: 12px;
+    text-align: center;
+    font-size: 16px;
+    color: rgba(39, 76, 91, 1);
+    outline: none;
+}
+.health-btn{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 52px;
+    padding: 0 24px;
+    background-color: rgba(39, 76, 91, 1);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.health-btn-arrow{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    border: 1px solid white;
+    border-radius: 50%;
+    font-size: 10px;
+}
+.bif{
+    padding-top: 100px;
+    padding-bottom: 140px;
+}
+.bif-conteiner{
+    max-width: 1150px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+.bif-top{
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-bottom: 24px;
+}
+.bif-top-1,
+.bif-top-2{
+    font-family: 'Open Sans', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 100%;
+    padding: 20px 41px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    gap: 20px;
+}
+.bif-top-1{
+    background-color: rgba(39, 76, 91, 1);
+    color: white;
+}
+.bif-top-2{
+    background-color: #eef4f0;
+    color: rgba(39, 76, 91, 1);
+}
+.bif-text{
+    padding-top: 17px;
+font-family: Open Sans,sans-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 165%;
+letter-spacing: 0%;
+text-align: center;
+color: rgb(93, 92, 92);
+}
+.sid-conteiner{
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+.sid-top-title{
+    font-family: Roboto,sans-serif;
+color: rgba(39, 76, 91, 1);
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 50px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+}
+.products {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding-top: 50px;
+}
+
+.product {
+    height: 483px;
+    padding: 20px;
+    background: var(--card);
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.product__badge {
+    align-self: flex-start;
+    padding: 7px 15px;
+    background: var(--dark);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 8px;
+}
+
+.product__img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    margin: auto 0;
+}
+
+.product__name {
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--dark);
+    padding-bottom: 13px;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.product__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+}
+
+.product__price del {
+    font-size: 15px;
+    color: #a0a0a0;
+    margin-right: 6px;
+}
+
+.product__price strong {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.product__stars {
+    color: var(--star);
+    font-size: 16px;
+    letter-spacing: 1px;
+}

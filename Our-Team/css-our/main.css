@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.about-hero{
+    height: 450px;
+    padding-top: 247px;
+    background: url("/Our-Team/css-our/Banner\ \(6\).png") center / cover no-repeat
+}
+.about-hero-conteiner{
+    width: min(1920px, calc(100% - 48px));
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.dif{
+    padding: 100px 20px 0;
+}
+.dif-conteiner{
+    max-width: 1401px;
+    margin: 0 auto;
+}
+
+
+.dif-top{
+    text-align: center;
+}
+.dif-top-text{
+    margin: 0;
+    font-family: Yellowtail, cursive;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 100%;
+    color: rgba(126, 182, 147, 1);
+}
+.dif-top-title{
+    margin: 10px 0 20px;
+    font-family: Roboto, sans-serif;
+    font-weight: 800;
+    font-size: 50px;
+    line-height: 100%;
+    color: rgba(39, 76, 91, 1);
+}
+.dif-top-p{
+    max-width: 650px;
+    margin: 0 auto;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 165%;
+    color: rgb(114, 114, 114);
+}
+
+
+.dif-center{
+    padding-top: 50px;
+}
+.dif-cards{
+    display: grid;
+    gap: 27px;
+     grid-template-columns: 1fr 1fr 1fr;
+    max-width: 1401px;
+    margin: 0 auto;
+}
+.dif-card{
+    flex: 1;
+    background: #f7f7f7;
+    border-radius: 30px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+.dif-card--active,
+.dif-card:hover{
+    background: #fff;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+.dif-card-img{
+    display: block;
+    width: 100%;
+    height: 485px;
+    object-fit: cover;
+}
+.dif-card-1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 20px;
+}
+.dif-card-text{
+    margin: 0;
+    font-family: Roboto, sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 100%;
+    color: rgba(39, 76, 91, 1);
+}
+.dif-card-p{
+    margin: 8px 0 0;
+    font-family: Yellowtail, cursive;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    color: rgba(126, 182, 147, 1);
+}
+.dif-card-logo-r{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}

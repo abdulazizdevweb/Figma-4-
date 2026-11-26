@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.raspberry {
+  position: relative;
+  width: 100%;
+  height: 1115px;
+  background: #fff;
+}
+
+/* 👇 FON RASM: faqat tepadagi ~900px qismini egallaydi */
+.rasp-bg {
+  width: 100%;
+  height: 900px;
+  background: url("/Black/css/Image\ \(42\).png") center / cover no-repeat;
+}
+
+.rasp-card {
+  position: absolute;
+  left: 50%;
+  top: 730px;
+  transform: translateX(-50%);
+  width: 1400px;
+  height: 380px;
+  display: flex;
+  background: #fff;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+}
+
+.rasp-left {
+  width: 890px;
+  padding: 0 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.rasp-title {
+  font-size: 64px;
+  font-weight: 700;
+  color: #274c5b;
+  margin-bottom: 30px;
+}
+
+.rasp-text {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #525c60;
+  max-width: 700px;
+}
+
+.rasp-right {
+  width: 510px;
+  background: #fafafa;
+  display: flex;
+  align-items: center;
+  padding-left: 100px;
+}
+
+.rasp-info {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.rasp-info li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.rasp-info .label {
+  width: 110px;
+  font-size: 20px;
+  font-weight: 500;
+  color: #274c5b;
+}
+
+.rasp-info .colon {
+  width: 30px;
+  font-size: 20px;
+  color: #274c5b;
+}
+
+.rasp-info .value {
+  font-size: 15px;
+  color: #525c60;
+}
+.hug{
+    padding-top: 70px;
+    padding-bottom: 120px;
+}
+.hug-title{
+    font-family: Roboto,sans-serif;
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 35px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+color: rgba(39, 76, 91, 1);
+}
+.hug-conteiner{
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 937px;
+    align-items: center;
+}
+.hug-top-text{
+    font-family: Open Sans,sans-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 165%;
+letter-spacing: 0%;
+color: rgba(82, 92, 96, 1);
+}
+.hug-center{
+    padding-top: 40px;
+}
+.hug-center-title{
+    font-family: Open Sans,sans-serif;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 165%;
+letter-spacing: 0%;
+text-align: center;
+color: rgba(82, 92, 96, 1);
+}
